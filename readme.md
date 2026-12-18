@@ -461,27 +461,6 @@ chmod 400 [개인키]
 ssh -i [개인키] opc@[ip]
 ```
 
-## Docker 설치
-
-```bash
-sudo dnf update -y
-sudo dnf install -y dnf-utils
-sudo dnf config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
-sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
-```
-
-## Docker 설치
-
-```bash
-curl -fsSL https://get.docker.com | sudo sh
-```
-
-### Docker 할때 sudo 없이 사용하기
-
-```bash
-sudo usermod -aG docker $USER
-```
-
 ## 용량부족 해결볍
 
 ```bash
