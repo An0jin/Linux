@@ -340,12 +340,6 @@ python3 -m pip config set global.break-system-packages true
 sudo apt install openjdk-21-jdk
 ```
 
-### Docker 설치
-
-```bash
-sudo apt install docker.io
-```
-
 #### Docker 할때 sudo 없이 사용하기
 
 ```bash
